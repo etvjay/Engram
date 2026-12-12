@@ -184,6 +184,12 @@ The SDK is currently a monorepo package surface; publication as an installable `
 
 ## Python SDK
 
+From the repository root, install the SDK into your Python 3.10+ virtual environment:
+
+```bash
+python -m pip install ./packages/python
+```
+
 ```python
 from engram import Engram
 
